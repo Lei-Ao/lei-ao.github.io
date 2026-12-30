@@ -17,6 +17,7 @@
       <div class="nav-links">
         <a href="#top">首页</a>
         <a href="#projects">项目</a>
+        <a href="#blog">博客</a>
         <a href="./stats.html">统计</a>
         <a href="#about">关于</a>
         <a class="nav-github" href="https://github.com/Lei-Ao" target="_blank" rel="noopener noreferrer">
@@ -54,7 +55,7 @@
       </div>
     </section>
 
-    <section class="projects-section" id="projects" aria-label="项目与文章">
+    <section class="projects-section" id="projects" aria-label="项目与博客">
       <div class="section-shell">
         <div class="category-block" id="category-projects">
           <div class="category-head">
@@ -97,22 +98,48 @@
         </article>
         </div>
 
-        <div class="category-block" id="category-articles">
+        <section class="category-block" id="blog" aria-labelledby="blog-title">
           <div class="category-head">
-            <h2 class="category-title">文章</h2>
-            <span class="category-sub">WRITING</span>
+            <h2 class="category-title" id="blog-title">博客</h2>
+            <span class="category-sub">BLOG</span>
             <span class="category-rule" aria-hidden="true"></span>
-            <span class="category-count category-count-soon">SOON</span>
+            <a class="category-count blog-all" href="https://blog.csdn.net/lei_LA" target="_blank" rel="noopener noreferrer">CSDN 查看全部 <span aria-hidden="true">↗</span></a>
           </div>
-          <div class="article-placeholder">
-            <div class="article-placeholder-inner">
-              <p class="article-placeholder-kicker">COMING SOON · 敬请期待</p>
-              <h3>文章，正在路上。</h3>
-              <p>关于工具、技术与日常思考的记录正在整理中。<br />等第一篇准备好，就会出现在这里。</p>
-              <span class="article-placeholder-tag">第一篇筹备中 ✦</span>
-            </div>
-          </div>
-        </div>
+          <ul class="blog-list">
+            <!-- csdn:start -->
+            <li>
+              <a class="blog-post" href="https://blog.csdn.net/lei_LA/article/details/171906176" target="_blank" rel="noopener noreferrer">
+                <h3><span>MIT 6.S191 Lecture 4 核心笔记：</span>从隐空间到生成模型</h3>
+                <p>生成模型为什么要学分布、密度估计与样本生成的区别、隐变量与柏拉图洞穴的比喻、自编码器的压缩与重建、瓶颈维度与重建质量的权衡…</p>
+                <div class="blog-meta">
+                  <time datetime="2026-12-05">2026.12.05</time>
+                  <span>阅读原文 <span aria-hidden="true">↗</span></span>
+                </div>
+              </a>
+            </li>
+            <li>
+              <a class="blog-post" href="https://blog.csdn.net/lei_LA/article/details/171870158" target="_blank" rel="noopener noreferrer">
+                <h3><span>MIT 6.S191 Lecture 3 核心笔记：</span>从像素到卷积神经网络</h3>
+                <p>图像如何表示成张量、分类与回归的区别、手工特征为什么失效、表示学习的特征层级、全连接网络处理图像的两个致命问题、卷积的局部连接与权值共享…</p>
+                <div class="blog-meta">
+                  <time datetime="2026-12-04">2026.12.04</time>
+                  <span>阅读原文 <span aria-hidden="true">↗</span></span>
+                </div>
+              </a>
+            </li>
+            <li>
+              <a class="blog-post" href="https://blog.csdn.net/lei_LA/article/details/171552456" target="_blank" rel="noopener noreferrer">
+                <h3><span>MIT 6.S191 Lecture 2 核心笔记：</span>从循环网络到注意力机制</h3>
+                <p>序列建模的四类任务、循环神经元、RNN 的状态更新、词嵌入、BPTT、梯度消失与爆炸、LSTM/GRU 的门控，以及自注意力与 Transformer。</p>
+                <div class="blog-meta">
+                  <time datetime="2026-11-28">2026.11.28</time>
+                  <span>阅读原文 <span aria-hidden="true">↗</span></span>
+                </div>
+              </a>
+            </li>
+            <!-- csdn:end -->
+          </ul>
+        </section>
       </div>
     </section>
 
