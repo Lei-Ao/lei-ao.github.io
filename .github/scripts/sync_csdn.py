@@ -10,7 +10,9 @@ from xml.etree import ElementTree
 
 
 HOME = Path(__file__).resolve().parents[2] / "index.html"
-PROFILE = "https://blog.csdn.net/lei_LA"
+AUTHOR = "lei_LA"
+FEED = f"https://rss.csdn.net/{AUTHOR}/rss/map"
+PROFILE = f"https://blog.csdn.net/{AUTHOR}"
 BEIJING = timezone(timedelta(hours=8))
 START, END = "<!-- csdn:start -->", "<!-- csdn:end -->"
 
@@ -46,7 +48,8 @@ def card(published, title, summary, url):
         heading = f"<span>{escape(series)}：</span>{escape(topic.strip())}"
     preview = f"\n                <p>{escape(summary)}</p>" if summary else ""
     return f"""            <li>
-              <a class="blog-post" href="{escape(url)}" target="_blank" rel="noopener noreferrer">
+              <a class="blog-post" href="{escape(url)}" target="_blank" rel="noopener noreferrer"
+                 aria-label="{escape(title)}，在新标签页阅读 CSDN 原文">
                 <h3>{heading}</h3>{preview}
                 <div class="blog-meta">
                   <time datetime="{published:%Y-%m-%d}">{published:%Y.%m.%d}</time>
@@ -66,7 +69,7 @@ def update(page, feed):
 
 
 if __name__ == "__main__":
-    with urlopen(f"{PROFILE}/rss/list", timeout=30) as response:
+    with urlopen(FEED, timeout=30) as response:
         feed = response.read()
     current = HOME.read_text(encoding="utf-8")
     updated = update(current, feed)
